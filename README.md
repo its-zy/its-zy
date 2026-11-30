@@ -16,7 +16,7 @@ Here are some ideas to get you started:
 -->
 
 ### About Me
-- 🌱 I’m currently studying at **Tongji University**, majoring in **Software Engineering**
+- 🌱 I’m currently pursuing a Master’s degree in **Artificial Intelligence** at **Zhejiang University**, with a Bachelor’s degree in **Software Engineering** from **Tongji University**.
 - 📫 How to reach me: its.zy@outlook.com
 
 ![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=it-zy&show_icons=true&theme=transparent)
